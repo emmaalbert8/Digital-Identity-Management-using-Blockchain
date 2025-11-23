@@ -204,7 +204,6 @@
         details-hash: (string-ascii 64)
     }
 )
-
 ;; Track activity count per identity
 (define-map activity-count
     { identity-id: uint }
