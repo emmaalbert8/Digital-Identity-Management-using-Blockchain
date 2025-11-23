@@ -702,7 +702,6 @@
         (ok true)
     )
 )
-
 ;; Add attestation (third-party verification)
 (define-public (add-attestation
     (identity-id uint)
