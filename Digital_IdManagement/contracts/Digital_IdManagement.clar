@@ -357,7 +357,6 @@
 )
 
 ;; Public functions
-
 ;; Register a trusted issuer (admin only)
 (define-public (register-issuer
     (issuer principal)
