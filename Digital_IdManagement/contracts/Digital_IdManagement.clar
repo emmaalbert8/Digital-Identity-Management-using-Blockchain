@@ -784,7 +784,6 @@
         (ok new-verification-id)
     )
 )
-
 ;; Complete verification
 (define-public (complete-verification
     (verification-id uint)
