@@ -963,7 +963,6 @@
         (ok true)
     )
 )
-
 ;; Recover identity using backup key
 (define-public (recover-identity
     (identity-id uint)
