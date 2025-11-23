@@ -564,7 +564,6 @@
         (ok new-credential-id)
     )
 )
-
 ;; Revoke a credential
 (define-public (revoke-credential (credential-id uint) (revocation-date uint))
     (let
