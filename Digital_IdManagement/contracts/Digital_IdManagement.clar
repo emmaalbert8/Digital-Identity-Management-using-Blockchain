@@ -51,7 +51,6 @@
         is-verified: bool
     }
 )
-
 ;; Map principal to identity ID
 (define-map principal-to-identity
     { owner: principal }
