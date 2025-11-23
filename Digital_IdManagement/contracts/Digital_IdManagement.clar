@@ -646,7 +646,6 @@
         (ok new-claim-id)
     )
 )
-
 ;; Grant data access to another party
 (define-public (grant-data-access
     (identity-id uint)
