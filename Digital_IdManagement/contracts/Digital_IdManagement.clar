@@ -117,7 +117,6 @@
         is-public: bool
     }
 )
-
 ;; Track claims per identity
 (define-map identity-claims
     { identity-id: uint, claim-type: (string-ascii 50) }
