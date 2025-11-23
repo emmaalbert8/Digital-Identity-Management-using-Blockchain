@@ -452,7 +452,6 @@
         (ok new-identity-id)
     )
 )
-
 ;; Add personal information
 (define-public (add-personal-info
     (identity-id uint)
