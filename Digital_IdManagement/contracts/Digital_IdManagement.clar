@@ -878,7 +878,6 @@
         (ok true)
     )
 )
-
 ;; Add backup key for recovery
 (define-public (add-backup-key
     (identity-id uint)
