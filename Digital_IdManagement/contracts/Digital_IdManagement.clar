@@ -182,7 +182,6 @@
         is-active: bool
     }
 )
-
 ;; Reputation Scores
 (define-map reputation
     { identity-id: uint }
